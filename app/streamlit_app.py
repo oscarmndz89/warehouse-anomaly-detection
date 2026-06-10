@@ -582,7 +582,7 @@ with col_recon:
     bars_pr = axes_rc[1].barh(
         labels[::-1],
         [tp_rates[l] * 100 for l in reversed(labels)],
-        color=[c + "bb" for c in reversed(c_list)],
+        color=[c[:7] + "bb" for c in reversed(c_list)],
         edgecolor="white", height=0.5,
     )
     for bar in bars_pr:
