@@ -25,6 +25,9 @@ data/*.parquet
 data/*.pkl
 data/*.json
 !data/.gitkeep
+# Scored outputs are committed so the Streamlit app runs on Streamlit Community Cloud
+!data/scored_shipments.csv
+!data/scored_reconciliation.csv
 
 # Environment variables
 .env
